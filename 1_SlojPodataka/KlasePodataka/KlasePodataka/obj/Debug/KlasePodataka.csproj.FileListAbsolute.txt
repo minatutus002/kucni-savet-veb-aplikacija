@@ -1,0 +1,18 @@
+C:\Users\CodexSandboxOffline\.codex\.sandbox\cwd\1cbeb0e037c0ed30\1_SlojPodataka\KlasePodataka\KlasePodataka\bin\Debug\KlasePodataka.dll
+C:\Users\CodexSandboxOffline\.codex\.sandbox\cwd\1cbeb0e037c0ed30\1_SlojPodataka\KlasePodataka\KlasePodataka\bin\Debug\KlasePodataka.pdb
+C:\Users\CodexSandboxOffline\.codex\.sandbox\cwd\1cbeb0e037c0ed30\1_SlojPodataka\KlasePodataka\KlasePodataka\bin\Debug\DBUtils.dll
+C:\Users\CodexSandboxOffline\.codex\.sandbox\cwd\1cbeb0e037c0ed30\1_SlojPodataka\KlasePodataka\KlasePodataka\bin\Debug\DBUtils.pdb
+C:\Users\CodexSandboxOffline\.codex\.sandbox\cwd\1cbeb0e037c0ed30\1_SlojPodataka\KlasePodataka\KlasePodataka\obj\Debug\KlasePodataka.csproj.AssemblyReference.cache
+C:\Users\CodexSandboxOffline\.codex\.sandbox\cwd\1cbeb0e037c0ed30\1_SlojPodataka\KlasePodataka\KlasePodataka\obj\Debug\KlasePodataka.csproj.CoreCompileInputs.cache
+C:\Users\CodexSandboxOffline\.codex\.sandbox\cwd\1cbeb0e037c0ed30\1_SlojPodataka\KlasePodataka\KlasePodataka\obj\Debug\KlasePod.C2AE2122.Up2Date
+C:\Users\CodexSandboxOffline\.codex\.sandbox\cwd\1cbeb0e037c0ed30\1_SlojPodataka\KlasePodataka\KlasePodataka\obj\Debug\KlasePodataka.dll
+C:\Users\CodexSandboxOffline\.codex\.sandbox\cwd\1cbeb0e037c0ed30\1_SlojPodataka\KlasePodataka\KlasePodataka\obj\Debug\KlasePodataka.pdb
+C:\Users\Asus\Desktop\Veb aplikacija za evidenciju sastanaka kućnog saveta u zgradi\1_SlojPodataka\KlasePodataka\KlasePodataka\bin\Debug\KlasePodataka.dll
+C:\Users\Asus\Desktop\Veb aplikacija za evidenciju sastanaka kućnog saveta u zgradi\1_SlojPodataka\KlasePodataka\KlasePodataka\bin\Debug\KlasePodataka.pdb
+C:\Users\Asus\Desktop\Veb aplikacija za evidenciju sastanaka kućnog saveta u zgradi\1_SlojPodataka\KlasePodataka\KlasePodataka\bin\Debug\DBUtils.dll
+C:\Users\Asus\Desktop\Veb aplikacija za evidenciju sastanaka kućnog saveta u zgradi\1_SlojPodataka\KlasePodataka\KlasePodataka\bin\Debug\DBUtils.pdb
+C:\Users\Asus\Desktop\Veb aplikacija za evidenciju sastanaka kućnog saveta u zgradi\1_SlojPodataka\KlasePodataka\KlasePodataka\obj\Debug\KlasePodataka.csproj.AssemblyReference.cache
+C:\Users\Asus\Desktop\Veb aplikacija za evidenciju sastanaka kućnog saveta u zgradi\1_SlojPodataka\KlasePodataka\KlasePodataka\obj\Debug\KlasePodataka.csproj.CoreCompileInputs.cache
+C:\Users\Asus\Desktop\Veb aplikacija za evidenciju sastanaka kućnog saveta u zgradi\1_SlojPodataka\KlasePodataka\KlasePodataka\obj\Debug\KlasePod.C2AE2122.Up2Date
+C:\Users\Asus\Desktop\Veb aplikacija za evidenciju sastanaka kućnog saveta u zgradi\1_SlojPodataka\KlasePodataka\KlasePodataka\obj\Debug\KlasePodataka.dll
+C:\Users\Asus\Desktop\Veb aplikacija za evidenciju sastanaka kućnog saveta u zgradi\1_SlojPodataka\KlasePodataka\KlasePodataka\obj\Debug\KlasePodataka.pdb

@@ -1,0 +1,26 @@
+C:\Users\CodexSandboxOffline\.codex\.sandbox\cwd\1cbeb0e037c0ed30\2_SlojPoslovneLogike\PoslovnaLogika\PoslovnaLogika\bin\Debug\PoslovnaLogika.dll
+C:\Users\CodexSandboxOffline\.codex\.sandbox\cwd\1cbeb0e037c0ed30\2_SlojPoslovneLogike\PoslovnaLogika\PoslovnaLogika\bin\Debug\PoslovnaLogika.pdb
+C:\Users\CodexSandboxOffline\.codex\.sandbox\cwd\1cbeb0e037c0ed30\2_SlojPoslovneLogike\PoslovnaLogika\PoslovnaLogika\bin\Debug\KlaseMapiranja.dll
+C:\Users\CodexSandboxOffline\.codex\.sandbox\cwd\1cbeb0e037c0ed30\2_SlojPoslovneLogike\PoslovnaLogika\PoslovnaLogika\bin\Debug\KlasePodataka.dll
+C:\Users\CodexSandboxOffline\.codex\.sandbox\cwd\1cbeb0e037c0ed30\2_SlojPoslovneLogike\PoslovnaLogika\PoslovnaLogika\bin\Debug\DBUtils.dll
+C:\Users\CodexSandboxOffline\.codex\.sandbox\cwd\1cbeb0e037c0ed30\2_SlojPoslovneLogike\PoslovnaLogika\PoslovnaLogika\bin\Debug\KlasePodataka.pdb
+C:\Users\CodexSandboxOffline\.codex\.sandbox\cwd\1cbeb0e037c0ed30\2_SlojPoslovneLogike\PoslovnaLogika\PoslovnaLogika\bin\Debug\KlaseMapiranja.pdb
+C:\Users\CodexSandboxOffline\.codex\.sandbox\cwd\1cbeb0e037c0ed30\2_SlojPoslovneLogike\PoslovnaLogika\PoslovnaLogika\bin\Debug\DBUtils.pdb
+C:\Users\CodexSandboxOffline\.codex\.sandbox\cwd\1cbeb0e037c0ed30\2_SlojPoslovneLogike\PoslovnaLogika\PoslovnaLogika\obj\Debug\PoslovnaLogika.csproj.AssemblyReference.cache
+C:\Users\CodexSandboxOffline\.codex\.sandbox\cwd\1cbeb0e037c0ed30\2_SlojPoslovneLogike\PoslovnaLogika\PoslovnaLogika\obj\Debug\PoslovnaLogika.csproj.CoreCompileInputs.cache
+C:\Users\CodexSandboxOffline\.codex\.sandbox\cwd\1cbeb0e037c0ed30\2_SlojPoslovneLogike\PoslovnaLogika\PoslovnaLogika\obj\Debug\Poslovna.5AADE7AF.Up2Date
+C:\Users\CodexSandboxOffline\.codex\.sandbox\cwd\1cbeb0e037c0ed30\2_SlojPoslovneLogike\PoslovnaLogika\PoslovnaLogika\obj\Debug\PoslovnaLogika.dll
+C:\Users\CodexSandboxOffline\.codex\.sandbox\cwd\1cbeb0e037c0ed30\2_SlojPoslovneLogike\PoslovnaLogika\PoslovnaLogika\obj\Debug\PoslovnaLogika.pdb
+C:\Users\Asus\Desktop\Veb aplikacija za evidenciju sastanaka kućnog saveta u zgradi\2_SlojPoslovneLogike\PoslovnaLogika\PoslovnaLogika\bin\Debug\PoslovnaLogika.dll
+C:\Users\Asus\Desktop\Veb aplikacija za evidenciju sastanaka kućnog saveta u zgradi\2_SlojPoslovneLogike\PoslovnaLogika\PoslovnaLogika\bin\Debug\PoslovnaLogika.pdb
+C:\Users\Asus\Desktop\Veb aplikacija za evidenciju sastanaka kućnog saveta u zgradi\2_SlojPoslovneLogike\PoslovnaLogika\PoslovnaLogika\bin\Debug\KlaseMapiranja.dll
+C:\Users\Asus\Desktop\Veb aplikacija za evidenciju sastanaka kućnog saveta u zgradi\2_SlojPoslovneLogike\PoslovnaLogika\PoslovnaLogika\bin\Debug\KlasePodataka.dll
+C:\Users\Asus\Desktop\Veb aplikacija za evidenciju sastanaka kućnog saveta u zgradi\2_SlojPoslovneLogike\PoslovnaLogika\PoslovnaLogika\bin\Debug\DBUtils.dll
+C:\Users\Asus\Desktop\Veb aplikacija za evidenciju sastanaka kućnog saveta u zgradi\2_SlojPoslovneLogike\PoslovnaLogika\PoslovnaLogika\bin\Debug\KlasePodataka.pdb
+C:\Users\Asus\Desktop\Veb aplikacija za evidenciju sastanaka kućnog saveta u zgradi\2_SlojPoslovneLogike\PoslovnaLogika\PoslovnaLogika\bin\Debug\KlaseMapiranja.pdb
+C:\Users\Asus\Desktop\Veb aplikacija za evidenciju sastanaka kućnog saveta u zgradi\2_SlojPoslovneLogike\PoslovnaLogika\PoslovnaLogika\bin\Debug\DBUtils.pdb
+C:\Users\Asus\Desktop\Veb aplikacija za evidenciju sastanaka kućnog saveta u zgradi\2_SlojPoslovneLogike\PoslovnaLogika\PoslovnaLogika\obj\Debug\PoslovnaLogika.csproj.AssemblyReference.cache
+C:\Users\Asus\Desktop\Veb aplikacija za evidenciju sastanaka kućnog saveta u zgradi\2_SlojPoslovneLogike\PoslovnaLogika\PoslovnaLogika\obj\Debug\PoslovnaLogika.csproj.CoreCompileInputs.cache
+C:\Users\Asus\Desktop\Veb aplikacija za evidenciju sastanaka kućnog saveta u zgradi\2_SlojPoslovneLogike\PoslovnaLogika\PoslovnaLogika\obj\Debug\Poslovna.5AADE7AF.Up2Date
+C:\Users\Asus\Desktop\Veb aplikacija za evidenciju sastanaka kućnog saveta u zgradi\2_SlojPoslovneLogike\PoslovnaLogika\PoslovnaLogika\obj\Debug\PoslovnaLogika.dll
+C:\Users\Asus\Desktop\Veb aplikacija za evidenciju sastanaka kućnog saveta u zgradi\2_SlojPoslovneLogike\PoslovnaLogika\PoslovnaLogika\obj\Debug\PoslovnaLogika.pdb

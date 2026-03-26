@@ -1,0 +1,12 @@
+C:\Users\CodexSandboxOffline\.codex\.sandbox\cwd\1cbeb0e037c0ed30\1_SlojPodataka\TehnoloskeKlase\DBUtils\bin\Debug\DBUtils.dll
+C:\Users\CodexSandboxOffline\.codex\.sandbox\cwd\1cbeb0e037c0ed30\1_SlojPodataka\TehnoloskeKlase\DBUtils\bin\Debug\DBUtils.pdb
+C:\Users\CodexSandboxOffline\.codex\.sandbox\cwd\1cbeb0e037c0ed30\1_SlojPodataka\TehnoloskeKlase\DBUtils\obj\Debug\DBUtils.csproj.AssemblyReference.cache
+C:\Users\CodexSandboxOffline\.codex\.sandbox\cwd\1cbeb0e037c0ed30\1_SlojPodataka\TehnoloskeKlase\DBUtils\obj\Debug\DBUtils.csproj.CoreCompileInputs.cache
+C:\Users\CodexSandboxOffline\.codex\.sandbox\cwd\1cbeb0e037c0ed30\1_SlojPodataka\TehnoloskeKlase\DBUtils\obj\Debug\DBUtils.dll
+C:\Users\CodexSandboxOffline\.codex\.sandbox\cwd\1cbeb0e037c0ed30\1_SlojPodataka\TehnoloskeKlase\DBUtils\obj\Debug\DBUtils.pdb
+C:\Users\Asus\Desktop\Veb aplikacija za evidenciju sastanaka kućnog saveta u zgradi\1_SlojPodataka\TehnoloskeKlase\DBUtils\bin\Debug\DBUtils.dll
+C:\Users\Asus\Desktop\Veb aplikacija za evidenciju sastanaka kućnog saveta u zgradi\1_SlojPodataka\TehnoloskeKlase\DBUtils\bin\Debug\DBUtils.pdb
+C:\Users\Asus\Desktop\Veb aplikacija za evidenciju sastanaka kućnog saveta u zgradi\1_SlojPodataka\TehnoloskeKlase\DBUtils\obj\Debug\DBUtils.csproj.AssemblyReference.cache
+C:\Users\Asus\Desktop\Veb aplikacija za evidenciju sastanaka kućnog saveta u zgradi\1_SlojPodataka\TehnoloskeKlase\DBUtils\obj\Debug\DBUtils.csproj.CoreCompileInputs.cache
+C:\Users\Asus\Desktop\Veb aplikacija za evidenciju sastanaka kućnog saveta u zgradi\1_SlojPodataka\TehnoloskeKlase\DBUtils\obj\Debug\DBUtils.dll
+C:\Users\Asus\Desktop\Veb aplikacija za evidenciju sastanaka kućnog saveta u zgradi\1_SlojPodataka\TehnoloskeKlase\DBUtils\obj\Debug\DBUtils.pdb

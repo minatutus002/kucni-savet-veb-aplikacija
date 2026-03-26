@@ -1,0 +1,16 @@
+C:\Users\Asus\Desktop\Veb aplikacija za evidenciju sastanaka kućnog saveta u zgradi\3_SlojServisa\WebServis\bin\WebServis.dll.config
+C:\Users\Asus\Desktop\Veb aplikacija za evidenciju sastanaka kućnog saveta u zgradi\3_SlojServisa\WebServis\bin\WebServis.dll
+C:\Users\Asus\Desktop\Veb aplikacija za evidenciju sastanaka kućnog saveta u zgradi\3_SlojServisa\WebServis\bin\WebServis.pdb
+C:\Users\Asus\Desktop\Veb aplikacija za evidenciju sastanaka kućnog saveta u zgradi\3_SlojServisa\WebServis\bin\KlasePodataka.dll
+C:\Users\Asus\Desktop\Veb aplikacija za evidenciju sastanaka kućnog saveta u zgradi\3_SlojServisa\WebServis\bin\PoslovnaLogika.dll
+C:\Users\Asus\Desktop\Veb aplikacija za evidenciju sastanaka kućnog saveta u zgradi\3_SlojServisa\WebServis\bin\KlaseMapiranja.dll
+C:\Users\Asus\Desktop\Veb aplikacija za evidenciju sastanaka kućnog saveta u zgradi\3_SlojServisa\WebServis\bin\DBUtils.dll
+C:\Users\Asus\Desktop\Veb aplikacija za evidenciju sastanaka kućnog saveta u zgradi\3_SlojServisa\WebServis\bin\PoslovnaLogika.pdb
+C:\Users\Asus\Desktop\Veb aplikacija za evidenciju sastanaka kućnog saveta u zgradi\3_SlojServisa\WebServis\bin\KlasePodataka.pdb
+C:\Users\Asus\Desktop\Veb aplikacija za evidenciju sastanaka kućnog saveta u zgradi\3_SlojServisa\WebServis\bin\KlaseMapiranja.pdb
+C:\Users\Asus\Desktop\Veb aplikacija za evidenciju sastanaka kućnog saveta u zgradi\3_SlojServisa\WebServis\bin\DBUtils.pdb
+C:\Users\Asus\Desktop\Veb aplikacija za evidenciju sastanaka kućnog saveta u zgradi\3_SlojServisa\WebServis\obj\Debug\WebServis.csproj.AssemblyReference.cache
+C:\Users\Asus\Desktop\Veb aplikacija za evidenciju sastanaka kućnog saveta u zgradi\3_SlojServisa\WebServis\obj\Debug\WebServis.csproj.CoreCompileInputs.cache
+C:\Users\Asus\Desktop\Veb aplikacija za evidenciju sastanaka kućnog saveta u zgradi\3_SlojServisa\WebServis\obj\Debug\WebServis.csproj.Up2Date
+C:\Users\Asus\Desktop\Veb aplikacija za evidenciju sastanaka kućnog saveta u zgradi\3_SlojServisa\WebServis\obj\Debug\WebServis.dll
+C:\Users\Asus\Desktop\Veb aplikacija za evidenciju sastanaka kućnog saveta u zgradi\3_SlojServisa\WebServis\obj\Debug\WebServis.pdb

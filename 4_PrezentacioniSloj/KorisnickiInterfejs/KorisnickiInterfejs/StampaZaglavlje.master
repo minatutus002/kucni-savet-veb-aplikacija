@@ -1,0 +1,28 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="StampaZaglavlje.master.cs" Inherits="KorisnickiInterfejs.StampaZaglavlje" %>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="sr">
+<head runat="server">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="Content/site.css?v=20260324-final" />
+    <title>Kućni savet - štampa</title>
+    <asp:ContentPlaceHolder ID="HeadContent" runat="server" />
+</head>
+<body class="app-body print-host-body">
+    <form id="form1" runat="server">
+        <div class="print-master-shell">
+            <header class="print-master-header">
+                <div>
+                    <strong>UNIVERZITET U NOVOM SADU</strong><br />
+                    <span>Tehnički fakultet "Mihajlo Pupin" Zrenjanin</span>
+                </div>
+                <div class="print-master-right">
+                    <strong>Kućni savet</strong><br />
+                    <span>Izveštaj i štampa podataka</span>
+                </div>
+            </header>
+            <asp:ContentPlaceHolder ID="MainContent" runat="server" />
+        </div>
+    </form>
+</body>
+</html>

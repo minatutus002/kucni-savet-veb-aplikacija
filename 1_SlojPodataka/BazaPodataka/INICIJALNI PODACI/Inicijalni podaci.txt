@@ -1,0 +1,107 @@
+USE [KucniSavetDB]
+GO
+
+
+SET IDENTITY_INSERT [dbo].[Zgrada] ON
+GO
+
+INSERT INTO [dbo].[Zgrada] ([IDZgrada], [Naziv], [Adresa])
+VALUES (1, N'Zgrada A', N'Glavna 1')
+GO
+
+SET IDENTITY_INSERT [dbo].[Zgrada] OFF
+GO
+
+
+SET IDENTITY_INSERT [dbo].[Stan] ON
+GO
+
+INSERT INTO [dbo].[Stan] ([IDStan], [BrojStana], [Sprat], [IDZgrada])
+VALUES (1, 1, 1, 1)
+GO
+
+SET IDENTITY_INSERT [dbo].[Stan] OFF
+GO
+
+
+SET IDENTITY_INSERT [dbo].[Korisnik] ON
+GO
+
+INSERT INTO [dbo].[Korisnik]
+    ([IDKorisnik], [Ime], [Prezime], [KorisnickoIme], [Sifra], [Telefon], [Email], [Uloga], [IDStan])
+VALUES
+    (1, N'Mina', N'Tutuš', N'admin', N'admin123', N'0616503472', N'admin@gmail.com', N'administrator', 1)
+
+INSERT INTO [dbo].[Korisnik]
+    ([IDKorisnik], [Ime], [Prezime], [KorisnickoIme], [Sifra], [Telefon], [Email], [Uloga], [IDStan])
+VALUES
+    (2, N'Ana', N'Ivić', N'stanar', N'stanar123', N'061111111', N'stanar@gmail.com', N'stanar', 1)
+GO
+
+SET IDENTITY_INSERT [dbo].[Korisnik] OFF
+GO
+
+
+SET IDENTITY_INSERT [dbo].[Sastanak] ON
+GO
+
+INSERT INTO [dbo].[Sastanak]
+    ([IDSastanak], [DatumVreme], [Mesto], [Tema], [Opis], [IDZgrada])
+VALUES
+    (1, CAST(N'2026-03-26T18:00:00.000' AS DATETIME), N'Sala mesne zajednice', N'Redovni sastanak stanara', N'Mesečni sastanak kućnog saveta.', 1)
+GO
+
+SET IDENTITY_INSERT [dbo].[Sastanak] OFF
+GO
+
+
+SET IDENTITY_INSERT [dbo].[TackaDnevnogReda] ON
+GO
+
+INSERT INTO [dbo].[TackaDnevnogReda]
+    ([IDTacka], [Naziv], [Opis], [RedniBroj], [IDSastanak])
+VALUES
+    (1, N'Sanacija lifta', N'Razmatranje ponuda za sanaciju lifta.', 1, 1)
+GO
+
+SET IDENTITY_INSERT [dbo].[TackaDnevnogReda] OFF
+GO
+
+
+SET IDENTITY_INSERT [dbo].[Odluka] ON
+GO
+
+INSERT INTO [dbo].[Odluka]
+    ([IDOdluka], [TekstOdluke], [DatumDonosenja], [IDTacka])
+VALUES
+    (1, N'Usvaja se prikupljanje ponuda za sanaciju lifta.', CAST(N'2026-03-26T00:00:00.000' AS DATETIME), 1)
+GO
+
+SET IDENTITY_INSERT [dbo].[Odluka] OFF
+GO
+
+
+SET IDENTITY_INSERT [dbo].[Glas] ON
+GO
+
+INSERT INTO [dbo].[Glas]
+    ([IDGlas], [TipGlasa], [DatumGlasanja], [IDOdluka], [IDKorisnik])
+VALUES
+    (1, N'ZA', CAST(N'2026-03-26T18:30:00.000' AS DATETIME), 1, 2)
+GO
+
+SET IDENTITY_INSERT [dbo].[Glas] OFF
+GO
+
+
+SET IDENTITY_INSERT [dbo].[Prisustvo] ON
+GO
+
+INSERT INTO [dbo].[Prisustvo]
+    ([IDPrisustvo], [DatumEvidencije], [Prisutan], [IDSastanak], [IDKorisnik])
+VALUES
+    (1, CAST(N'2026-03-26T17:55:00.000' AS DATETIME), 1, 1, 2)
+GO
+
+SET IDENTITY_INSERT [dbo].[Prisustvo] OFF
+GO

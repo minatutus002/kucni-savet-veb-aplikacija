@@ -1,0 +1,41 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site.master.cs" Inherits="KorisnickiInterfejs.SiteMaster" %>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="sr">
+<head runat="server">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="Content/site.css?v=20260324-final" />
+    <title>Kućni savet</title>
+    <asp:ContentPlaceHolder ID="HeadContent" runat="server" />
+</head>
+<body class="app-body">
+    <form id="form1" runat="server">
+        <div class="app-shell">
+            <div class="app-header auth-hero no-print">
+                <div class="brand auth-brand">
+                    <div class="brand-mark auth-brand-mark">
+                        <span class="auth-brand-mark-text">KS</span>
+                    </div>
+                    <div class="auth-brand-copy">
+                        <span class="brand-kicker">Stambena zajednica</span>
+                        <h1>Kućni savet</h1>
+                        <p>Evidencija sastanaka, odluka i glasanja stanara</p>
+                    </div>
+                </div>
+                <div class="auth-header-meta master-nav-pills">
+                    <a class="auth-header-pill" href="Default.aspx">Početna</a>
+                    <a class="auth-header-pill auth-header-pill-muted" href="About.aspx">Autor</a>
+                    <a class="auth-header-pill auth-header-pill-muted" href="Login.aspx">Prijava</a>
+                </div>
+            </div>
+            <main class="page-card public-template-card">
+                <asp:ContentPlaceHolder ID="MainContent" runat="server" />
+            </main>
+            <footer class="app-footer no-print">
+                <strong>Kućni savet</strong>
+                <span>Razvoj višeslojnog softvera - seminarski rad</span>
+            </footer>
+        </div>
+    </form>
+</body>
+</html>

@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<sifarnik naziv="Tipovi glasova">
+  <stavka vrednost="PROTIV" tekst="PROTIV" />
+  <stavka vrednost="UZDRZAN" tekst="UZDRŽAN" />
+  <stavka vrednost="ZA" tekst="ZA" />
+</sifarnik>

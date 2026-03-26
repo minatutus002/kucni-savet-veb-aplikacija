@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "..\\3_SlojServisa\\WebServis\\WebServis.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "..\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\KorisnickiInterfejs.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

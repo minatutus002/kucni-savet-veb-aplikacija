@@ -1,0 +1,30 @@
+C:\Users\Asus\Desktop\Veb aplikacija za evidenciju sastanaka kućnog saveta u zgradi\4_PrezentacioniSloj\PrezentacionaLogika\PrezentacionaLogika\bin\Debug\PrezentacionaLogika.dll
+C:\Users\Asus\Desktop\Veb aplikacija za evidenciju sastanaka kućnog saveta u zgradi\4_PrezentacioniSloj\PrezentacionaLogika\PrezentacionaLogika\bin\Debug\PrezentacionaLogika.pdb
+C:\Users\Asus\Desktop\Veb aplikacija za evidenciju sastanaka kućnog saveta u zgradi\4_PrezentacioniSloj\PrezentacionaLogika\PrezentacionaLogika\bin\Debug\KlasePodataka.dll
+C:\Users\Asus\Desktop\Veb aplikacija za evidenciju sastanaka kućnog saveta u zgradi\4_PrezentacioniSloj\PrezentacionaLogika\PrezentacionaLogika\bin\Debug\PoslovnaLogika.dll
+C:\Users\Asus\Desktop\Veb aplikacija za evidenciju sastanaka kućnog saveta u zgradi\4_PrezentacioniSloj\PrezentacionaLogika\PrezentacionaLogika\bin\Debug\DBUtils.dll
+C:\Users\Asus\Desktop\Veb aplikacija za evidenciju sastanaka kućnog saveta u zgradi\4_PrezentacioniSloj\PrezentacionaLogika\PrezentacionaLogika\bin\Debug\KlaseMapiranja.dll
+C:\Users\Asus\Desktop\Veb aplikacija za evidenciju sastanaka kućnog saveta u zgradi\4_PrezentacioniSloj\PrezentacionaLogika\PrezentacionaLogika\bin\Debug\KlasePodataka.pdb
+C:\Users\Asus\Desktop\Veb aplikacija za evidenciju sastanaka kućnog saveta u zgradi\4_PrezentacioniSloj\PrezentacionaLogika\PrezentacionaLogika\bin\Debug\PoslovnaLogika.pdb
+C:\Users\Asus\Desktop\Veb aplikacija za evidenciju sastanaka kućnog saveta u zgradi\4_PrezentacioniSloj\PrezentacionaLogika\PrezentacionaLogika\bin\Debug\DBUtils.pdb
+C:\Users\Asus\Desktop\Veb aplikacija za evidenciju sastanaka kućnog saveta u zgradi\4_PrezentacioniSloj\PrezentacionaLogika\PrezentacionaLogika\bin\Debug\KlaseMapiranja.pdb
+C:\Users\Asus\Desktop\Veb aplikacija za evidenciju sastanaka kućnog saveta u zgradi\4_PrezentacioniSloj\PrezentacionaLogika\PrezentacionaLogika\obj\Debug\PrezentacionaLogika.csproj.AssemblyReference.cache
+C:\Users\Asus\Desktop\Veb aplikacija za evidenciju sastanaka kućnog saveta u zgradi\4_PrezentacioniSloj\PrezentacionaLogika\PrezentacionaLogika\obj\Debug\PrezentacionaLogika.csproj.CoreCompileInputs.cache
+C:\Users\Asus\Desktop\Veb aplikacija za evidenciju sastanaka kućnog saveta u zgradi\4_PrezentacioniSloj\PrezentacionaLogika\PrezentacionaLogika\obj\Debug\Prezenta.34EB9E51.Up2Date
+C:\Users\Asus\Desktop\Veb aplikacija za evidenciju sastanaka kućnog saveta u zgradi\4_PrezentacioniSloj\PrezentacionaLogika\PrezentacionaLogika\obj\Debug\PrezentacionaLogika.dll
+C:\Users\Asus\Desktop\Veb aplikacija za evidenciju sastanaka kućnog saveta u zgradi\4_PrezentacioniSloj\PrezentacionaLogika\PrezentacionaLogika\obj\Debug\PrezentacionaLogika.pdb
+C:\Users\CodexSandboxOffline\.codex\.sandbox\cwd\1cbeb0e037c0ed30\4_PrezentacioniSloj\PrezentacionaLogika\PrezentacionaLogika\bin\Debug\PrezentacionaLogika.dll
+C:\Users\CodexSandboxOffline\.codex\.sandbox\cwd\1cbeb0e037c0ed30\4_PrezentacioniSloj\PrezentacionaLogika\PrezentacionaLogika\bin\Debug\PrezentacionaLogika.pdb
+C:\Users\CodexSandboxOffline\.codex\.sandbox\cwd\1cbeb0e037c0ed30\4_PrezentacioniSloj\PrezentacionaLogika\PrezentacionaLogika\bin\Debug\KlasePodataka.dll
+C:\Users\CodexSandboxOffline\.codex\.sandbox\cwd\1cbeb0e037c0ed30\4_PrezentacioniSloj\PrezentacionaLogika\PrezentacionaLogika\bin\Debug\PoslovnaLogika.dll
+C:\Users\CodexSandboxOffline\.codex\.sandbox\cwd\1cbeb0e037c0ed30\4_PrezentacioniSloj\PrezentacionaLogika\PrezentacionaLogika\bin\Debug\DBUtils.dll
+C:\Users\CodexSandboxOffline\.codex\.sandbox\cwd\1cbeb0e037c0ed30\4_PrezentacioniSloj\PrezentacionaLogika\PrezentacionaLogika\bin\Debug\KlaseMapiranja.dll
+C:\Users\CodexSandboxOffline\.codex\.sandbox\cwd\1cbeb0e037c0ed30\4_PrezentacioniSloj\PrezentacionaLogika\PrezentacionaLogika\bin\Debug\KlasePodataka.pdb
+C:\Users\CodexSandboxOffline\.codex\.sandbox\cwd\1cbeb0e037c0ed30\4_PrezentacioniSloj\PrezentacionaLogika\PrezentacionaLogika\bin\Debug\PoslovnaLogika.pdb
+C:\Users\CodexSandboxOffline\.codex\.sandbox\cwd\1cbeb0e037c0ed30\4_PrezentacioniSloj\PrezentacionaLogika\PrezentacionaLogika\bin\Debug\DBUtils.pdb
+C:\Users\CodexSandboxOffline\.codex\.sandbox\cwd\1cbeb0e037c0ed30\4_PrezentacioniSloj\PrezentacionaLogika\PrezentacionaLogika\bin\Debug\KlaseMapiranja.pdb
+C:\Users\CodexSandboxOffline\.codex\.sandbox\cwd\1cbeb0e037c0ed30\4_PrezentacioniSloj\PrezentacionaLogika\PrezentacionaLogika\obj\Debug\PrezentacionaLogika.csproj.AssemblyReference.cache
+C:\Users\CodexSandboxOffline\.codex\.sandbox\cwd\1cbeb0e037c0ed30\4_PrezentacioniSloj\PrezentacionaLogika\PrezentacionaLogika\obj\Debug\PrezentacionaLogika.csproj.CoreCompileInputs.cache
+C:\Users\CodexSandboxOffline\.codex\.sandbox\cwd\1cbeb0e037c0ed30\4_PrezentacioniSloj\PrezentacionaLogika\PrezentacionaLogika\obj\Debug\Prezenta.34EB9E51.Up2Date
+C:\Users\CodexSandboxOffline\.codex\.sandbox\cwd\1cbeb0e037c0ed30\4_PrezentacioniSloj\PrezentacionaLogika\PrezentacionaLogika\obj\Debug\PrezentacionaLogika.dll
+C:\Users\CodexSandboxOffline\.codex\.sandbox\cwd\1cbeb0e037c0ed30\4_PrezentacioniSloj\PrezentacionaLogika\PrezentacionaLogika\obj\Debug\PrezentacionaLogika.pdb

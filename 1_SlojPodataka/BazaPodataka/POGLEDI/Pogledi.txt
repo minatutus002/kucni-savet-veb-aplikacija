@@ -1,0 +1,148 @@
+USE [KucniSavetDB]
+GO
+
+
+CREATE VIEW [dbo].[vw_IzvestajSastanka]
+AS
+SELECT 
+    s.IDSastanak,
+    s.DatumVreme,
+    s.Mesto,
+    s.Tema,
+    s.Opis,
+    t.IDTacka,
+    t.RedniBroj,
+    t.Naziv AS NazivTacke,
+    t.Opis AS OpisTacke,
+    o.IDOdluka,
+    o.TekstOdluke,
+    o.DatumDonosenja
+FROM [dbo].[Sastanak] AS s
+LEFT JOIN [dbo].[TackaDnevnogReda] AS t
+    ON t.IDSastanak = s.IDSastanak
+LEFT JOIN [dbo].[Odluka] AS o
+    ON o.IDTacka = t.IDTacka
+GO
+
+
+CREATE VIEW [dbo].[vw_KorisniciSaStanovima]
+AS
+SELECT
+    k.IDKorisnik,
+    k.Ime,
+    k.Prezime,
+    k.KorisnickoIme,
+    k.Telefon,
+    k.Email,
+    k.Uloga,
+    s.IDStan,
+    s.BrojStana,
+    s.Sprat,
+    z.IDZgrada,
+    z.Naziv AS NazivZgrade,
+    z.Adresa AS AdresaZgrade
+FROM [dbo].[Korisnik] AS k
+INNER JOIN [dbo].[Stan] AS s
+    ON s.IDStan = k.IDStan
+INNER JOIN [dbo].[Zgrada] AS z
+    ON z.IDZgrada = s.IDZgrada
+GO
+
+
+CREATE VIEW [dbo].[vw_OdlukeSaTackamaISastancima]
+AS
+SELECT
+    o.IDOdluka,
+    o.TekstOdluke,
+    o.DatumDonosenja,
+    t.IDTacka,
+    t.Naziv AS NazivTacke,
+    t.Opis AS OpisTacke,
+    t.RedniBroj,
+    s.IDSastanak,
+    s.Tema AS TemaSastanka,
+    s.DatumVreme AS DatumVremeSastanka,
+    s.Mesto AS MestoSastanka,
+    z.IDZgrada,
+    z.Naziv AS NazivZgrade,
+    z.Adresa AS AdresaZgrade
+FROM [dbo].[Odluka] AS o
+INNER JOIN [dbo].[TackaDnevnogReda] AS t
+    ON t.IDTacka = o.IDTacka
+INNER JOIN [dbo].[Sastanak] AS s
+    ON s.IDSastanak = t.IDSastanak
+LEFT JOIN [dbo].[Zgrada] AS z
+    ON z.IDZgrada = s.IDZgrada
+GO
+
+
+CREATE VIEW [dbo].[vw_RezimeGlasanjaPoOdluci]
+AS
+SELECT
+    o.IDOdluka,
+    o.TekstOdluke,
+    o.DatumDonosenja,
+    t.IDTacka,
+    t.Naziv AS NazivTacke,
+    t.RedniBroj,
+    s.IDSastanak,
+    s.Tema AS TemaSastanka,
+    s.DatumVreme AS DatumVremeSastanka,
+    COUNT(g.IDGlas) AS UkupanBrojGlasova,
+    SUM(CASE WHEN g.TipGlasa = 'ZA' THEN 1 ELSE 0 END) AS BrojZa,
+    SUM(CASE WHEN g.TipGlasa = 'PROTIV' THEN 1 ELSE 0 END) AS BrojProtiv,
+    SUM(CASE WHEN g.TipGlasa IN ('UZDRŽAN', 'UZDRZAN') THEN 1 ELSE 0 END) AS BrojUzdrzanih,
+    COUNT(DISTINCT g.IDKorisnik) AS BrojStanaraKojiSuGlasali
+FROM [dbo].[Odluka] AS o
+INNER JOIN [dbo].[TackaDnevnogReda] AS t
+    ON t.IDTacka = o.IDTacka
+INNER JOIN [dbo].[Sastanak] AS s
+    ON s.IDSastanak = t.IDSastanak
+LEFT JOIN [dbo].[Glas] AS g
+    ON g.IDOdluka = o.IDOdluka
+GROUP BY
+    o.IDOdluka,
+    o.TekstOdluke,
+    o.DatumDonosenja,
+    t.IDTacka,
+    t.Naziv,
+    t.RedniBroj,
+    s.IDSastanak,
+    s.Tema,
+    s.DatumVreme
+GO
+
+
+CREATE VIEW [dbo].[vw_SastanciSaStatistikom]
+AS
+SELECT
+    s.IDSastanak,
+    s.DatumVreme,
+    s.Mesto,
+    s.Tema,
+    s.Opis,
+    s.IDZgrada,
+    z.Naziv AS NazivZgrade,
+    z.Adresa AS AdresaZgrade,
+    COUNT(DISTINCT t.IDTacka) AS BrojTacakaDnevnogReda,
+    COUNT(DISTINCT o.IDOdluka) AS BrojOdluka,
+    COUNT(DISTINCT g.IDGlas) AS BrojGlasova
+FROM [dbo].[Sastanak] AS s
+LEFT JOIN [dbo].[Zgrada] AS z
+    ON z.IDZgrada = s.IDZgrada
+LEFT JOIN [dbo].[TackaDnevnogReda] AS t
+    ON t.IDSastanak = s.IDSastanak
+LEFT JOIN [dbo].[Odluka] AS o
+    ON o.IDTacka = t.IDTacka
+LEFT JOIN [dbo].[Glas] AS g
+    ON g.IDOdluka = o.IDOdluka
+GROUP BY
+    s.IDSastanak,
+    s.DatumVreme,
+    s.Mesto,
+    s.Tema,
+    s.Opis,
+    s.IDZgrada,
+    z.Naziv,
+    z.Adresa
+GO

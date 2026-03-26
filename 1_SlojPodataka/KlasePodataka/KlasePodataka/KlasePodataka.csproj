@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{86CD4AB7-56C9-4DA0-A9D6-280257DCE370}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>KlasePodataka</RootNamespace>
+    <AssemblyName>KlasePodataka</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AdminStatistikaKlasa.cs" />
+    <Compile Include="AktivnostKlasa.cs" />
+    <Compile Include="GlasKlasa.cs" />
+    <Compile Include="GlasListaKlasa.cs" />
+    <Compile Include="IGlasRepozitorijum.cs" />
+    <Compile Include="IIstorijaAktivnostiRepozitorijum.cs" />
+    <Compile Include="IKorisnikRepozitorijum.cs" />
+    <Compile Include="IOdlukaRepozitorijum.cs" />
+    <Compile Include="IPrisustvoRepozitorijum.cs" />
+    <Compile Include="ISastanakRepozitorijum.cs" />
+    <Compile Include="KorisnikKlasa.cs" />
+    <Compile Include="KorisnikListaKlasa.cs" />
+    <Compile Include="ObavestenjeKlasa.cs" />
+    <Compile Include="OdlukaKlasa.cs" />
+    <Compile Include="OdlukaListaKlasa.cs" />
+    <Compile Include="PrisustvoKlasa.cs" />
+    <Compile Include="PrisustvoListaKlasa.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="SPIstorijaAktivnostiDBKlasa.cs" />
+    <Compile Include="SastanakKlasa.cs" />
+    <Compile Include="SastanakListaKlasa.cs" />
+    <Compile Include="SifarnikStavkaKlasa.cs" />
+    <Compile Include="SPGlasDBKlasa.cs" />
+    <Compile Include="SPKorisnikDBKlasa.cs" />
+    <Compile Include="SPOdlukaDBKlasa.cs" />
+    <Compile Include="SPPrisustvoDBKlasa.cs" />
+    <Compile Include="SPSastanakDBKlasa.cs" />
+    <Compile Include="SPStanDBKlasa.cs" />
+    <Compile Include="SPTackaDnevnogRedaDBKlasa.cs" />
+    <Compile Include="SPZgradaDBKlasa.cs" />
+    <Compile Include="StanKlasa.cs" />
+    <Compile Include="StanListaKlasa.cs" />
+    <Compile Include="StanTabelaDBKlasa.cs" />
+    <Compile Include="TackaDnevnogRedaKlasa.cs" />
+    <Compile Include="TackaDnevnogRedaListaKlasa.cs" />
+    <Compile Include="XMLSifarnikKlasa.cs" />
+    <Compile Include="ZgradaKlasa.cs" />
+    <Compile Include="ZgradaListaKlasa.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="..\..\XML\TipoviGlasova.xml">
+      <Link>XML\TipoviGlasova.xml</Link>
+      <LogicalName>KlasePodataka.XML.TipoviGlasova.xml</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\..\XML\UlogeKorisnika.xml">
+      <Link>XML\UlogeKorisnika.xml</Link>
+      <LogicalName>KlasePodataka.XML.UlogeKorisnika.xml</LogicalName>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\TehnoloskeKlase\DBUtils\DBUtils.csproj">
+      <Project>{4386bc04-6a04-40cd-9233-cbd52cdbe94b}</Project>
+      <Name>DBUtils</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

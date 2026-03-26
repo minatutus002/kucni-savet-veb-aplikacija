@@ -1,0 +1,700 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\KucniSavet\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4386BC04-6A04-40CD-9233-CBD52CDBE94B}|..\\1_SlojPodataka\\TehnoloskeKlase\\DBUtils\\DBUtils.csproj|c:\\users\\asus\\desktop\\veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\1_slojpodataka\\tehnoloskeklase\\dbutils\\konekcijaklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|WebServis||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86CD4AB7-56C9-4DA0-A9D6-280257DCE370}|..\\1_SlojPodataka\\KlasePodataka\\KlasePodataka\\KlasePodataka.csproj|c:\\users\\asus\\desktop\\veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\1_slojpodataka\\klasepodataka\\klasepodataka\\zgradaklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86CD4AB7-56C9-4DA0-A9D6-280257DCE370}|..\\1_SlojPodataka\\KlasePodataka\\KlasePodataka\\KlasePodataka.csproj|c:\\users\\asus\\desktop\\veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\1_slojpodataka\\klasepodataka\\klasepodataka\\spglasdbklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86CD4AB7-56C9-4DA0-A9D6-280257DCE370}|..\\1_SlojPodataka\\KlasePodataka\\KlasePodataka\\KlasePodataka.csproj|c:\\users\\asus\\desktop\\veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\1_slojpodataka\\klasepodataka\\klasepodataka\\sastanakklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86CD4AB7-56C9-4DA0-A9D6-280257DCE370}|..\\1_SlojPodataka\\KlasePodataka\\KlasePodataka\\KlasePodataka.csproj|c:\\users\\asus\\desktop\\veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\1_slojpodataka\\klasepodataka\\klasepodataka\\odlukaklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86CD4AB7-56C9-4DA0-A9D6-280257DCE370}|..\\1_SlojPodataka\\KlasePodataka\\KlasePodataka\\KlasePodataka.csproj|c:\\users\\asus\\desktop\\veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\1_slojpodataka\\klasepodataka\\klasepodataka\\korisnikklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86CD4AB7-56C9-4DA0-A9D6-280257DCE370}|..\\1_SlojPodataka\\KlasePodataka\\KlasePodataka\\KlasePodataka.csproj|c:\\users\\asus\\desktop\\veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\1_slojpodataka\\klasepodataka\\klasepodataka\\glasklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4386BC04-6A04-40CD-9233-CBD52CDBE94B}|..\\1_SlojPodataka\\TehnoloskeKlase\\DBUtils\\DBUtils.csproj|c:\\users\\asus\\desktop\\veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\1_slojpodataka\\tehnoloskeklase\\dbutils\\tabelaklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C3C674A-785A-48E5-B87B-B1940D62D0DC}|..\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\KorisnickiInterfejs.csproj|c:\\users\\asus\\desktop\\veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\4_prezentacionisloj\\korisnickiinterfejs\\korisnickiinterfejs\\stanovi.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86CD4AB7-56C9-4DA0-A9D6-280257DCE370}|..\\1_SlojPodataka\\KlasePodataka\\KlasePodataka\\KlasePodataka.csproj|c:\\users\\asus\\desktop\\veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\1_slojpodataka\\klasepodataka\\klasepodataka\\spzgradadbklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C3C674A-785A-48E5-B87B-B1940D62D0DC}|..\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\KorisnickiInterfejs.csproj|c:\\users\\asus\\desktop\\veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\4_prezentacionisloj\\korisnickiinterfejs\\korisnickiinterfejs\\odluke.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C3C674A-785A-48E5-B87B-B1940D62D0DC}|..\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\KorisnickiInterfejs.csproj|c:\\users\\asus\\desktop\\veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\4_prezentacionisloj\\korisnickiinterfejs\\korisnickiinterfejs\\pocetnastanar.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C3C674A-785A-48E5-B87B-B1940D62D0DC}|..\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\KorisnickiInterfejs.csproj|c:\\users\\asus\\desktop\\veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\4_prezentacionisloj\\korisnickiinterfejs\\korisnickiinterfejs\\pregledsastankastanar.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C3C674A-785A-48E5-B87B-B1940D62D0DC}|..\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\KorisnickiInterfejs.csproj|c:\\users\\asus\\desktop\\veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\4_prezentacionisloj\\korisnickiinterfejs\\korisnickiinterfejs\\pregledsastankastanar.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C3C674A-785A-48E5-B87B-B1940D62D0DC}|..\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\KorisnickiInterfejs.csproj|c:\\users\\asus\\desktop\\veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\4_prezentacionisloj\\korisnickiinterfejs\\korisnickiinterfejs\\glasanje.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C3C674A-785A-48E5-B87B-B1940D62D0DC}|..\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\KorisnickiInterfejs.csproj|c:\\users\\asus\\desktop\\veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\4_prezentacionisloj\\korisnickiinterfejs\\korisnickiinterfejs\\glasanje.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{046878F2-D741-494B-8D67-0DF31F8AA9CC}|..\\2_SlojPoslovneLogike\\PoslovnaLogika\\PoslovnaLogika\\PoslovnaLogika.csproj|c:\\users\\asus\\desktop\\veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\2_slojposlovnelogike\\poslovnalogika\\poslovnalogika\\glaslogika.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{046878F2-D741-494B-8D67-0DF31F8AA9CC}|..\\2_SlojPoslovneLogike\\PoslovnaLogika\\PoslovnaLogika\\PoslovnaLogika.csproj|c:\\users\\asus\\desktop\\veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\2_slojposlovnelogike\\poslovnalogika\\poslovnalogika\\odlukalogika.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86CD4AB7-56C9-4DA0-A9D6-280257DCE370}|..\\1_SlojPodataka\\KlasePodataka\\KlasePodataka\\KlasePodataka.csproj|c:\\users\\asus\\desktop\\veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\1_slojpodataka\\klasepodataka\\klasepodataka\\spodlukadbklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C3C674A-785A-48E5-B87B-B1940D62D0DC}|..\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\KorisnickiInterfejs.csproj|c:\\users\\asus\\desktop\\veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\4_prezentacionisloj\\korisnickiinterfejs\\korisnickiinterfejs\\pocetnaadmin.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C3C674A-785A-48E5-B87B-B1940D62D0DC}|..\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\KorisnickiInterfejs.csproj|c:\\users\\asus\\desktop\\veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\4_prezentacionisloj\\korisnickiinterfejs\\korisnickiinterfejs\\odluke.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C3C674A-785A-48E5-B87B-B1940D62D0DC}|..\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\KorisnickiInterfejs.csproj|c:\\users\\asus\\desktop\\veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\4_prezentacionisloj\\korisnickiinterfejs\\korisnickiinterfejs\\tackednevnogreda.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C3C674A-785A-48E5-B87B-B1940D62D0DC}|..\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\KorisnickiInterfejs.csproj|c:\\users\\asus\\desktop\\veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\4_prezentacionisloj\\korisnickiinterfejs\\korisnickiinterfejs\\tackednevnogreda.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{046878F2-D741-494B-8D67-0DF31F8AA9CC}|..\\2_SlojPoslovneLogike\\PoslovnaLogika\\PoslovnaLogika\\PoslovnaLogika.csproj|c:\\users\\asus\\desktop\\veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\2_slojposlovnelogike\\poslovnalogika\\poslovnalogika\\tackadnevnogredalogika.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86CD4AB7-56C9-4DA0-A9D6-280257DCE370}|..\\1_SlojPodataka\\KlasePodataka\\KlasePodataka\\KlasePodataka.csproj|c:\\users\\asus\\desktop\\veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\1_slojpodataka\\klasepodataka\\klasepodataka\\sptackadnevnogredadbklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C3C674A-785A-48E5-B87B-B1940D62D0DC}|..\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\KorisnickiInterfejs.csproj|c:\\users\\asus\\desktop\\veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\4_prezentacionisloj\\korisnickiinterfejs\\korisnickiinterfejs\\sastanci.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C3C674A-785A-48E5-B87B-B1940D62D0DC}|..\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\KorisnickiInterfejs.csproj|c:\\users\\asus\\desktop\\veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\4_prezentacionisloj\\korisnickiinterfejs\\korisnickiinterfejs\\sastanci.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{046878F2-D741-494B-8D67-0DF31F8AA9CC}|..\\2_SlojPoslovneLogike\\PoslovnaLogika\\PoslovnaLogika\\PoslovnaLogika.csproj|c:\\users\\asus\\desktop\\veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\2_slojposlovnelogike\\poslovnalogika\\poslovnalogika\\sastanaklogika.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C3C674A-785A-48E5-B87B-B1940D62D0DC}|..\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\KorisnickiInterfejs.csproj|c:\\users\\asus\\desktop\\veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\4_prezentacionisloj\\korisnickiinterfejs\\korisnickiinterfejs\\korisnici.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C3C674A-785A-48E5-B87B-B1940D62D0DC}|..\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\KorisnickiInterfejs.csproj|c:\\users\\asus\\desktop\\veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\4_prezentacionisloj\\korisnickiinterfejs\\korisnickiinterfejs\\korisnici.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{046878F2-D741-494B-8D67-0DF31F8AA9CC}|..\\2_SlojPoslovneLogike\\PoslovnaLogika\\PoslovnaLogika\\PoslovnaLogika.csproj|c:\\users\\asus\\desktop\\veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\2_slojposlovnelogike\\poslovnalogika\\poslovnalogika\\stanlogika.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C3C674A-785A-48E5-B87B-B1940D62D0DC}|..\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\KorisnickiInterfejs.csproj|c:\\users\\asus\\desktop\\veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\4_prezentacionisloj\\korisnickiinterfejs\\korisnickiinterfejs\\stanovi.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{046878F2-D741-494B-8D67-0DF31F8AA9CC}|..\\2_SlojPoslovneLogike\\PoslovnaLogika\\PoslovnaLogika\\PoslovnaLogika.csproj|c:\\users\\asus\\desktop\\veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\2_slojposlovnelogike\\poslovnalogika\\poslovnalogika\\korisniklogika.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C3C674A-785A-48E5-B87B-B1940D62D0DC}|..\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\KorisnickiInterfejs.csproj|c:\\users\\asus\\desktop\\veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\4_prezentacionisloj\\korisnickiinterfejs\\korisnickiinterfejs\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C3C674A-785A-48E5-B87B-B1940D62D0DC}|..\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\KorisnickiInterfejs.csproj|c:\\users\\asus\\desktop\\veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\4_prezentacionisloj\\korisnickiinterfejs\\korisnickiinterfejs\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C3C674A-785A-48E5-B87B-B1940D62D0DC}|..\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\KorisnickiInterfejs.csproj|c:\\users\\asus\\desktop\\veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\4_prezentacionisloj\\korisnickiinterfejs\\korisnickiinterfejs\\pocetnastanar.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C3C674A-785A-48E5-B87B-B1940D62D0DC}|..\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\KorisnickiInterfejs.csproj|c:\\users\\asus\\desktop\\veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\4_prezentacionisloj\\korisnickiinterfejs\\korisnickiinterfejs\\pocetnaadmin.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C3C674A-785A-48E5-B87B-B1940D62D0DC}|..\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\KorisnickiInterfejs.csproj|c:\\users\\asus\\desktop\\veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\4_prezentacionisloj\\korisnickiinterfejs\\korisnickiinterfejs\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{046878F2-D741-494B-8D67-0DF31F8AA9CC}|..\\2_SlojPoslovneLogike\\PoslovnaLogika\\PoslovnaLogika\\PoslovnaLogika.csproj|c:\\users\\asus\\desktop\\veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\2_slojposlovnelogike\\poslovnalogika\\poslovnalogika\\zgradalogika.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86CD4AB7-56C9-4DA0-A9D6-280257DCE370}|..\\1_SlojPodataka\\KlasePodataka\\KlasePodataka\\KlasePodataka.csproj|c:\\users\\asus\\desktop\\veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\1_slojpodataka\\klasepodataka\\klasepodataka\\tackadnevnogredaklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86CD4AB7-56C9-4DA0-A9D6-280257DCE370}|..\\1_SlojPodataka\\KlasePodataka\\KlasePodataka\\KlasePodataka.csproj|c:\\users\\asus\\desktop\\veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\1_slojpodataka\\klasepodataka\\klasepodataka\\spsastanakdbklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86CD4AB7-56C9-4DA0-A9D6-280257DCE370}|..\\1_SlojPodataka\\KlasePodataka\\KlasePodataka\\KlasePodataka.csproj|c:\\users\\asus\\desktop\\veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\1_slojpodataka\\klasepodataka\\klasepodataka\\spstandbklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86CD4AB7-56C9-4DA0-A9D6-280257DCE370}|..\\1_SlojPodataka\\KlasePodataka\\KlasePodataka\\KlasePodataka.csproj|c:\\users\\asus\\desktop\\veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\1_slojpodataka\\klasepodataka\\klasepodataka\\spkorisnikdbklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86CD4AB7-56C9-4DA0-A9D6-280257DCE370}|..\\1_SlojPodataka\\KlasePodataka\\KlasePodataka\\KlasePodataka.csproj|c:\\users\\asus\\desktop\\veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\1_slojpodataka\\klasepodataka\\klasepodataka\\stanklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "KonekcijaKlasa.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\1_SlojPodataka\\TehnoloskeKlase\\DBUtils\\KonekcijaKlasa.cs",
+              "RelativeDocumentMoniker": "..\\1_SlojPodataka\\TehnoloskeKlase\\DBUtils\\KonekcijaKlasa.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\1_SlojPodataka\\TehnoloskeKlase\\DBUtils\\KonekcijaKlasa.cs",
+              "RelativeToolTip": "..\\1_SlojPodataka\\TehnoloskeKlase\\DBUtils\\KonekcijaKlasa.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwBUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T15:03:13.597Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "WebServis",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\3_SlojServisa\\WebServis\\WebServis.csproj",
+              "RelativeDocumentMoniker": "..\\3_SlojServisa\\WebServis\\WebServis.csproj",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\3_SlojServisa\\WebServis\\WebServis.csproj",
+              "RelativeToolTip": "..\\3_SlojServisa\\WebServis\\WebServis.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-03-25T17:42:28.07Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ZgradaKlasa.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\1_SlojPodataka\\KlasePodataka\\KlasePodataka\\ZgradaKlasa.cs",
+              "RelativeDocumentMoniker": "..\\1_SlojPodataka\\KlasePodataka\\KlasePodataka\\ZgradaKlasa.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\1_SlojPodataka\\KlasePodataka\\KlasePodataka\\ZgradaKlasa.cs",
+              "RelativeToolTip": "..\\1_SlojPodataka\\KlasePodataka\\KlasePodataka\\ZgradaKlasa.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAcAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T14:25:34.997Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "PregledSastankaStanar.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\PregledSastankaStanar.aspx.cs",
+              "RelativeDocumentMoniker": "..\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\PregledSastankaStanar.aspx.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\PregledSastankaStanar.aspx.cs",
+              "RelativeToolTip": "..\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\PregledSastankaStanar.aspx.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAiwCkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T20:13:42.885Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PregledSastankaStanar.aspx",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\PregledSastankaStanar.aspx",
+              "RelativeDocumentMoniker": "..\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\PregledSastankaStanar.aspx",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\PregledSastankaStanar.aspx",
+              "RelativeToolTip": "..\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\PregledSastankaStanar.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-10T20:11:34.551Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Glasanje.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\Glasanje.aspx.cs",
+              "RelativeDocumentMoniker": "..\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\Glasanje.aspx.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\Glasanje.aspx.cs",
+              "RelativeToolTip": "..\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\Glasanje.aspx.cs",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAiwHcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T22:18:57.896Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Glasanje.aspx",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\Glasanje.aspx",
+              "RelativeDocumentMoniker": "..\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\Glasanje.aspx",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\Glasanje.aspx",
+              "RelativeToolTip": "..\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\Glasanje.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-09T22:18:22.728Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Odluke.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\Odluke.aspx.cs",
+              "RelativeDocumentMoniker": "..\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\Odluke.aspx.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\Odluke.aspx.cs",
+              "RelativeToolTip": "..\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\Odluke.aspx.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAD4v7wAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T22:07:16.334Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Odluke.aspx",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\Odluke.aspx",
+              "RelativeDocumentMoniker": "..\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\Odluke.aspx",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\Odluke.aspx",
+              "RelativeToolTip": "..\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\Odluke.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-09T22:06:42.14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "TackeDnevnogReda.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\TackeDnevnogReda.aspx.cs",
+              "RelativeDocumentMoniker": "..\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\TackeDnevnogReda.aspx.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\TackeDnevnogReda.aspx.cs",
+              "RelativeToolTip": "..\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\TackeDnevnogReda.aspx.cs",
+              "ViewState": "AgIAAIgAAAAAAAAAAAAiwKEAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T21:27:44.294Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "TackeDnevnogReda.aspx",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\TackeDnevnogReda.aspx",
+              "RelativeDocumentMoniker": "..\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\TackeDnevnogReda.aspx",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\TackeDnevnogReda.aspx",
+              "RelativeToolTip": "..\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\TackeDnevnogReda.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-09T21:26:08.357Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Sastanci.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\Sastanci.aspx.cs",
+              "RelativeDocumentMoniker": "..\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\Sastanci.aspx.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\Sastanci.aspx.cs",
+              "RelativeToolTip": "..\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\Sastanci.aspx.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAAB0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T22:23:32.097Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Sastanci.aspx",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\Sastanci.aspx",
+              "RelativeDocumentMoniker": "..\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\Sastanci.aspx",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\Sastanci.aspx",
+              "RelativeToolTip": "..\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\Sastanci.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-08T22:22:49.095Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Korisnici.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\Korisnici.aspx.cs",
+              "RelativeDocumentMoniker": "..\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\Korisnici.aspx.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\Korisnici.aspx.cs",
+              "RelativeToolTip": "..\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\Korisnici.aspx.cs",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAuwI0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T21:21:39.423Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Korisnici.aspx",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\Korisnici.aspx",
+              "RelativeDocumentMoniker": "..\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\Korisnici.aspx",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\Korisnici.aspx",
+              "RelativeToolTip": "..\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\Korisnici.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-08T21:20:45.485Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Stanovi.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\Stanovi.aspx.cs",
+              "RelativeDocumentMoniker": "..\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\Stanovi.aspx.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\Stanovi.aspx.cs",
+              "RelativeToolTip": "..\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\Stanovi.aspx.cs",
+              "ViewState": "AgIAAOYAAAAAAAAAAAAowOwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T20:23:24.035Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Stanovi.aspx",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\Stanovi.aspx",
+              "RelativeDocumentMoniker": "..\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\Stanovi.aspx",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\Stanovi.aspx",
+              "RelativeToolTip": "..\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\Stanovi.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-08T20:20:26.413Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "PocetnaStanar.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\PocetnaStanar.aspx.cs",
+              "RelativeDocumentMoniker": "..\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\PocetnaStanar.aspx.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\PocetnaStanar.aspx.cs",
+              "RelativeToolTip": "..\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\PocetnaStanar.aspx.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAgwBkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T19:48:03.21Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PocetnaStanar.aspx",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\PocetnaStanar.aspx",
+              "RelativeDocumentMoniker": "..\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\PocetnaStanar.aspx",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\PocetnaStanar.aspx",
+              "RelativeToolTip": "..\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\PocetnaStanar.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-08T19:47:27.025Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "PocetnaAdmin.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\PocetnaAdmin.aspx.cs",
+              "RelativeDocumentMoniker": "..\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\PocetnaAdmin.aspx.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\PocetnaAdmin.aspx.cs",
+              "RelativeToolTip": "..\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\PocetnaAdmin.aspx.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAwBkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T19:47:01.501Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "PocetnaAdmin.aspx",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\PocetnaAdmin.aspx",
+              "RelativeDocumentMoniker": "..\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\PocetnaAdmin.aspx",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\PocetnaAdmin.aspx",
+              "RelativeToolTip": "..\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\PocetnaAdmin.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-08T19:46:02.016Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Login.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\Login.aspx.cs",
+              "RelativeDocumentMoniker": "..\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\Login.aspx.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\Login.aspx.cs",
+              "RelativeToolTip": "..\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\Login.aspx.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T19:45:22.447Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Login.aspx",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\Login.aspx",
+              "RelativeDocumentMoniker": "..\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\Login.aspx",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\Login.aspx",
+              "RelativeToolTip": "..\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\Login.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-08T19:43:22.32Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\Web.config",
+              "RelativeDocumentMoniker": "..\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\Web.config",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\Web.config",
+              "RelativeToolTip": "..\\4_PrezentacioniSloj\\KorisnickiInterfejs\\KorisnickiInterfejs\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-03-07T20:21:03.795Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "ZgradaLogika.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\2_SlojPoslovneLogike\\PoslovnaLogika\\PoslovnaLogika\\ZgradaLogika.cs",
+              "RelativeDocumentMoniker": "..\\2_SlojPoslovneLogike\\PoslovnaLogika\\PoslovnaLogika\\ZgradaLogika.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\2_SlojPoslovneLogike\\PoslovnaLogika\\PoslovnaLogika\\ZgradaLogika.cs",
+              "RelativeToolTip": "..\\2_SlojPoslovneLogike\\PoslovnaLogika\\PoslovnaLogika\\ZgradaLogika.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAQwFUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T19:59:52.438Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "StanLogika.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\2_SlojPoslovneLogike\\PoslovnaLogika\\PoslovnaLogika\\StanLogika.cs",
+              "RelativeDocumentMoniker": "..\\2_SlojPoslovneLogike\\PoslovnaLogika\\PoslovnaLogika\\StanLogika.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\2_SlojPoslovneLogike\\PoslovnaLogika\\PoslovnaLogika\\StanLogika.cs",
+              "RelativeToolTip": "..\\2_SlojPoslovneLogike\\PoslovnaLogika\\PoslovnaLogika\\StanLogika.cs",
+              "ViewState": "AgIAAGoAAAAAAAAAAAAgwG0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T19:59:13.488Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "GlasLogika.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\2_SlojPoslovneLogike\\PoslovnaLogika\\PoslovnaLogika\\GlasLogika.cs",
+              "RelativeDocumentMoniker": "..\\2_SlojPoslovneLogike\\PoslovnaLogika\\PoslovnaLogika\\GlasLogika.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\2_SlojPoslovneLogike\\PoslovnaLogika\\PoslovnaLogika\\GlasLogika.cs",
+              "RelativeToolTip": "..\\2_SlojPoslovneLogike\\PoslovnaLogika\\PoslovnaLogika\\GlasLogika.cs",
+              "ViewState": "AgIAAG4AAAAAAAAAAAAiwHkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T19:51:11.934Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "OdlukaLogika.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\2_SlojPoslovneLogike\\PoslovnaLogika\\PoslovnaLogika\\OdlukaLogika.cs",
+              "RelativeDocumentMoniker": "..\\2_SlojPoslovneLogike\\PoslovnaLogika\\PoslovnaLogika\\OdlukaLogika.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\2_SlojPoslovneLogike\\PoslovnaLogika\\PoslovnaLogika\\OdlukaLogika.cs",
+              "RelativeToolTip": "..\\2_SlojPoslovneLogike\\PoslovnaLogika\\PoslovnaLogika\\OdlukaLogika.cs",
+              "ViewState": "AgIAAIMAAAAAAAAAAAAiwIgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T19:49:54.5Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "TackaDnevnogRedaLogika.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\2_SlojPoslovneLogike\\PoslovnaLogika\\PoslovnaLogika\\TackaDnevnogRedaLogika.cs",
+              "RelativeDocumentMoniker": "..\\2_SlojPoslovneLogike\\PoslovnaLogika\\PoslovnaLogika\\TackaDnevnogRedaLogika.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\2_SlojPoslovneLogike\\PoslovnaLogika\\PoslovnaLogika\\TackaDnevnogRedaLogika.cs",
+              "RelativeToolTip": "..\\2_SlojPoslovneLogike\\PoslovnaLogika\\PoslovnaLogika\\TackaDnevnogRedaLogika.cs",
+              "ViewState": "AgIAAJgAAAAAAAAAAAAiwKYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T19:30:31.529Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "SastanakLogika.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\2_SlojPoslovneLogike\\PoslovnaLogika\\PoslovnaLogika\\SastanakLogika.cs",
+              "RelativeDocumentMoniker": "..\\2_SlojPoslovneLogike\\PoslovnaLogika\\PoslovnaLogika\\SastanakLogika.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\2_SlojPoslovneLogike\\PoslovnaLogika\\PoslovnaLogika\\SastanakLogika.cs",
+              "RelativeToolTip": "..\\2_SlojPoslovneLogike\\PoslovnaLogika\\PoslovnaLogika\\SastanakLogika.cs",
+              "ViewState": "AgIAAHMAAAAAAAAAAAAmwHgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T19:26:52.136Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "KorisnikLogika.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\2_SlojPoslovneLogike\\PoslovnaLogika\\PoslovnaLogika\\KorisnikLogika.cs",
+              "RelativeDocumentMoniker": "..\\2_SlojPoslovneLogike\\PoslovnaLogika\\PoslovnaLogika\\KorisnikLogika.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\2_SlojPoslovneLogike\\PoslovnaLogika\\PoslovnaLogika\\KorisnikLogika.cs",
+              "RelativeToolTip": "..\\2_SlojPoslovneLogike\\PoslovnaLogika\\PoslovnaLogika\\KorisnikLogika.cs",
+              "ViewState": "AgIAAIkAAAAAAAAAAAAuwJkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T19:14:19.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SPGlasDBKlasa.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\1_SlojPodataka\\KlasePodataka\\KlasePodataka\\SPGlasDBKlasa.cs",
+              "RelativeDocumentMoniker": "..\\1_SlojPodataka\\KlasePodataka\\KlasePodataka\\SPGlasDBKlasa.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\1_SlojPodataka\\KlasePodataka\\KlasePodataka\\SPGlasDBKlasa.cs",
+              "RelativeToolTip": "..\\1_SlojPodataka\\KlasePodataka\\KlasePodataka\\SPGlasDBKlasa.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAswEUAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T18:52:45.022Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "SPOdlukaDBKlasa.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\1_SlojPodataka\\KlasePodataka\\KlasePodataka\\SPOdlukaDBKlasa.cs",
+              "RelativeDocumentMoniker": "..\\1_SlojPodataka\\KlasePodataka\\KlasePodataka\\SPOdlukaDBKlasa.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\1_SlojPodataka\\KlasePodataka\\KlasePodataka\\SPOdlukaDBKlasa.cs",
+              "RelativeToolTip": "..\\1_SlojPodataka\\KlasePodataka\\KlasePodataka\\SPOdlukaDBKlasa.cs",
+              "ViewState": "AgIAALEAAAAAAAAAAAAiwL8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T18:51:56.019Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "SPTackaDnevnogRedaDBKlasa.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\1_SlojPodataka\\KlasePodataka\\KlasePodataka\\SPTackaDnevnogRedaDBKlasa.cs",
+              "RelativeDocumentMoniker": "..\\1_SlojPodataka\\KlasePodataka\\KlasePodataka\\SPTackaDnevnogRedaDBKlasa.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\1_SlojPodataka\\KlasePodataka\\KlasePodataka\\SPTackaDnevnogRedaDBKlasa.cs",
+              "RelativeToolTip": "..\\1_SlojPodataka\\KlasePodataka\\KlasePodataka\\SPTackaDnevnogRedaDBKlasa.cs",
+              "ViewState": "AgIAAJsAAAAAAAAAAAAiwKkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T18:48:45.68Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "SPSastanakDBKlasa.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\1_SlojPodataka\\KlasePodataka\\KlasePodataka\\SPSastanakDBKlasa.cs",
+              "RelativeDocumentMoniker": "..\\1_SlojPodataka\\KlasePodataka\\KlasePodataka\\SPSastanakDBKlasa.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\1_SlojPodataka\\KlasePodataka\\KlasePodataka\\SPSastanakDBKlasa.cs",
+              "RelativeToolTip": "..\\1_SlojPodataka\\KlasePodataka\\KlasePodataka\\SPSastanakDBKlasa.cs",
+              "ViewState": "AgIAAIwAAAAAAAAAAAAkwJkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T18:47:33.064Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SPZgradaDBKlasa.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\1_SlojPodataka\\KlasePodataka\\KlasePodataka\\SPZgradaDBKlasa.cs",
+              "RelativeDocumentMoniker": "..\\1_SlojPodataka\\KlasePodataka\\KlasePodataka\\SPZgradaDBKlasa.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\1_SlojPodataka\\KlasePodataka\\KlasePodataka\\SPZgradaDBKlasa.cs",
+              "RelativeToolTip": "..\\1_SlojPodataka\\KlasePodataka\\KlasePodataka\\SPZgradaDBKlasa.cs",
+              "ViewState": "AgIAAIUAAAAAAAAAAAAmwJMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T18:47:01.865Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "SPStanDBKlasa.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\1_SlojPodataka\\KlasePodataka\\KlasePodataka\\SPStanDBKlasa.cs",
+              "RelativeDocumentMoniker": "..\\1_SlojPodataka\\KlasePodataka\\KlasePodataka\\SPStanDBKlasa.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\1_SlojPodataka\\KlasePodataka\\KlasePodataka\\SPStanDBKlasa.cs",
+              "RelativeToolTip": "..\\1_SlojPodataka\\KlasePodataka\\KlasePodataka\\SPStanDBKlasa.cs",
+              "ViewState": "AgIAAIcAAAAAAAAAAAAmwJUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T18:45:21.526Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "SPKorisnikDBKlasa.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\1_SlojPodataka\\KlasePodataka\\KlasePodataka\\SPKorisnikDBKlasa.cs",
+              "RelativeDocumentMoniker": "..\\1_SlojPodataka\\KlasePodataka\\KlasePodataka\\SPKorisnikDBKlasa.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\1_SlojPodataka\\KlasePodataka\\KlasePodataka\\SPKorisnikDBKlasa.cs",
+              "RelativeToolTip": "..\\1_SlojPodataka\\KlasePodataka\\KlasePodataka\\SPKorisnikDBKlasa.cs",
+              "ViewState": "AgIAAKgAAAAAAAAAAAAAALoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T15:08:35.64Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TabelaKlasa.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\1_SlojPodataka\\TehnoloskeKlase\\DBUtils\\TabelaKlasa.cs",
+              "RelativeDocumentMoniker": "..\\1_SlojPodataka\\TehnoloskeKlase\\DBUtils\\TabelaKlasa.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\1_SlojPodataka\\TehnoloskeKlase\\DBUtils\\TabelaKlasa.cs",
+              "RelativeToolTip": "..\\1_SlojPodataka\\TehnoloskeKlase\\DBUtils\\TabelaKlasa.cs",
+              "ViewState": "AgIAAIYAAAAAAAAAAAAuwIYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T15:06:20.871Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "GlasKlasa.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\1_SlojPodataka\\KlasePodataka\\KlasePodataka\\GlasKlasa.cs",
+              "RelativeDocumentMoniker": "..\\1_SlojPodataka\\KlasePodataka\\KlasePodataka\\GlasKlasa.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\1_SlojPodataka\\KlasePodataka\\KlasePodataka\\GlasKlasa.cs",
+              "RelativeToolTip": "..\\1_SlojPodataka\\KlasePodataka\\KlasePodataka\\GlasKlasa.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAIwA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T14:35:02.034Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "OdlukaKlasa.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\1_SlojPodataka\\KlasePodataka\\KlasePodataka\\OdlukaKlasa.cs",
+              "RelativeDocumentMoniker": "..\\1_SlojPodataka\\KlasePodataka\\KlasePodataka\\OdlukaKlasa.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\1_SlojPodataka\\KlasePodataka\\KlasePodataka\\OdlukaKlasa.cs",
+              "RelativeToolTip": "..\\1_SlojPodataka\\KlasePodataka\\KlasePodataka\\OdlukaKlasa.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T14:33:04.982Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "TackaDnevnogRedaKlasa.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\1_SlojPodataka\\KlasePodataka\\KlasePodataka\\TackaDnevnogRedaKlasa.cs",
+              "RelativeDocumentMoniker": "..\\1_SlojPodataka\\KlasePodataka\\KlasePodataka\\TackaDnevnogRedaKlasa.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\1_SlojPodataka\\KlasePodataka\\KlasePodataka\\TackaDnevnogRedaKlasa.cs",
+              "RelativeToolTip": "..\\1_SlojPodataka\\KlasePodataka\\KlasePodataka\\TackaDnevnogRedaKlasa.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAwA0AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T14:30:02.825Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SastanakKlasa.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\1_SlojPodataka\\KlasePodataka\\KlasePodataka\\SastanakKlasa.cs",
+              "RelativeDocumentMoniker": "..\\1_SlojPodataka\\KlasePodataka\\KlasePodataka\\SastanakKlasa.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\1_SlojPodataka\\KlasePodataka\\KlasePodataka\\SastanakKlasa.cs",
+              "RelativeToolTip": "..\\1_SlojPodataka\\KlasePodataka\\KlasePodataka\\SastanakKlasa.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T14:27:27.01Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "StanKlasa.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\1_SlojPodataka\\KlasePodataka\\KlasePodataka\\StanKlasa.cs",
+              "RelativeDocumentMoniker": "..\\1_SlojPodataka\\KlasePodataka\\KlasePodataka\\StanKlasa.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\1_SlojPodataka\\KlasePodataka\\KlasePodataka\\StanKlasa.cs",
+              "RelativeToolTip": "..\\1_SlojPodataka\\KlasePodataka\\KlasePodataka\\StanKlasa.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAqwA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T13:44:52.326Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "KorisnikKlasa.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\1_SlojPodataka\\KlasePodataka\\KlasePodataka\\KorisnikKlasa.cs",
+              "RelativeDocumentMoniker": "..\\1_SlojPodataka\\KlasePodataka\\KlasePodataka\\KorisnikKlasa.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Veb aplikacija za evidenciju sastanaka ku\u0107nog saveta u zgradi\\1_SlojPodataka\\KlasePodataka\\KlasePodataka\\KorisnikKlasa.cs",
+              "RelativeToolTip": "..\\1_SlojPodataka\\KlasePodataka\\KlasePodataka\\KorisnikKlasa.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T13:36:19.627Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

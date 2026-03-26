@@ -1,0 +1,241 @@
+USE [master]
+GO
+
+IF DB_ID('KucniSavetDB') IS NULL
+BEGIN
+    CREATE DATABASE [KucniSavetDB]
+END
+GO
+
+USE [KucniSavetDB]
+GO
+
+
+CREATE TABLE [dbo].[Zgrada](
+    [IDZgrada] [int] IDENTITY(1,1) NOT NULL,
+     NOT NULL,
+     NOT NULL
+)
+GO
+
+ALTER TABLE [dbo].[Zgrada]
+ADD CONSTRAINT [PK_Zgrada] PRIMARY KEY CLUSTERED
+(
+    [IDZgrada] ASC
+)
+GO
+
+
+CREATE TABLE [dbo].[Stan](
+    [IDStan] [int] IDENTITY(1,1) NOT NULL,
+    [BrojStana] [int] NOT NULL,
+    [Sprat] [int] NOT NULL,
+    [IDZgrada] [int] NOT NULL
+)
+GO
+
+ALTER TABLE [dbo].[Stan]
+ADD CONSTRAINT [PK_Stan] PRIMARY KEY CLUSTERED
+(
+    [IDStan] ASC
+)
+GO
+
+
+CREATE TABLE [dbo].[Korisnik](
+    [IDKorisnik] [int] IDENTITY(1,1) NOT NULL,
+     NOT NULL,
+     NOT NULL,
+     NOT NULL,
+     NOT NULL,
+     NOT NULL,
+     NOT NULL,
+     NOT NULL,
+    [IDStan] [int] NOT NULL
+)
+GO
+
+ALTER TABLE [dbo].[Korisnik]
+ADD CONSTRAINT [PK_Korisnik] PRIMARY KEY CLUSTERED
+(
+    [IDKorisnik] ASC
+)
+GO
+
+ALTER TABLE [dbo].[Korisnik]
+ADD CONSTRAINT [UQ_Korisnik_KorisnickoIme] UNIQUE
+(
+    [KorisnickoIme]
+)
+GO
+
+
+CREATE TABLE [dbo].[Sastanak](
+    [IDSastanak] [int] IDENTITY(1,1) NOT NULL,
+    [DatumVreme] [datetime] NOT NULL,
+     NOT NULL,
+     NOT NULL,
+     NULL,
+    [IDZgrada] [int] NOT NULL
+)
+GO
+
+ALTER TABLE [dbo].[Sastanak]
+ADD CONSTRAINT [PK_Sastanak] PRIMARY KEY CLUSTERED
+(
+    [IDSastanak] ASC
+)
+GO
+
+
+CREATE TABLE [dbo].[TackaDnevnogReda](
+    [IDTacka] [int] IDENTITY(1,1) NOT NULL,
+     NOT NULL,
+     NULL,
+    [RedniBroj] [int] NOT NULL,
+    [IDSastanak] [int] NOT NULL
+)
+GO
+
+ALTER TABLE [dbo].[TackaDnevnogReda]
+ADD CONSTRAINT [PK_Tacka] PRIMARY KEY CLUSTERED
+(
+    [IDTacka] ASC
+)
+GO
+
+
+CREATE TABLE [dbo].[Odluka](
+    [IDOdluka] [int] IDENTITY(1,1) NOT NULL,
+     NOT NULL,
+    [DatumDonosenja] [datetime] NOT NULL,
+    [IDTacka] [int] NOT NULL
+)
+GO
+
+ALTER TABLE [dbo].[Odluka]
+ADD CONSTRAINT [PK_Odluka] PRIMARY KEY CLUSTERED
+(
+    [IDOdluka] ASC
+)
+GO
+
+
+CREATE TABLE [dbo].[GLAS](
+    [IDGlas] [int] IDENTITY(1,1) NOT NULL,
+     NOT NULL,
+    [DatumGlasanja] [datetime] NOT NULL,
+    [IDOdluka] [int] NOT NULL,
+    [IDKorisnik] [int] NOT NULL
+)
+GO
+
+ALTER TABLE [dbo].[GLAS]
+ADD CONSTRAINT [PK_Glas] PRIMARY KEY CLUSTERED
+(
+    [IDGlas] ASC
+)
+GO
+
+ALTER TABLE [dbo].[GLAS]
+ADD CONSTRAINT [UQ_Glas] UNIQUE
+(
+    [IDOdluka],
+    [IDKorisnik]
+)
+GO
+
+
+CREATE TABLE [dbo].[Prisustvo](
+    [IDPrisustvo] [int] IDENTITY(1,1) NOT NULL,
+    [DatumEvidencije] [datetime] NOT NULL,
+    [Prisutan] [bit] NOT NULL,
+    [IDSastanak] [int] NOT NULL,
+    [IDKorisnik] [int] NOT NULL
+)
+GO
+
+ALTER TABLE [dbo].[Prisustvo]
+ADD CONSTRAINT [PK_Prisustvo] PRIMARY KEY CLUSTERED
+(
+    [IDPrisustvo] ASC
+)
+GO
+
+ALTER TABLE [dbo].[Prisustvo]
+ADD CONSTRAINT [UQ_Prisustvo_SastanakKorisnik] UNIQUE
+(
+    [IDSastanak],
+    [IDKorisnik]
+)
+GO
+
+
+CREATE TABLE [dbo].[IstorijaAktivnosti](
+    [IDAktivnost] [int] IDENTITY(1,1) NOT NULL,
+     NOT NULL,
+    [EntitetId] [int] NOT NULL,
+     NOT NULL,
+     NOT NULL,
+    [DatumVreme] [datetime] NOT NULL,
+     NOT NULL
+)
+GO
+
+ALTER TABLE [dbo].[IstorijaAktivnosti]
+ADD CONSTRAINT [PK_IstorijaAktivnosti] PRIMARY KEY CLUSTERED
+(
+    [IDAktivnost] ASC
+)
+GO
+
+
+CREATE INDEX [IX_IstorijaAktivnosti_DatumVreme]
+ON [dbo].[IstorijaAktivnosti]([DatumVreme] DESC)
+GO
+
+
+ALTER TABLE [dbo].[Stan]
+ADD CONSTRAINT [FK_Stan_Zgrada] FOREIGN KEY([IDZgrada])
+REFERENCES [dbo].[Zgrada]([IDZgrada])
+GO
+
+ALTER TABLE [dbo].[Korisnik]
+ADD CONSTRAINT [FK_Korisnik_Stan] FOREIGN KEY([IDStan])
+REFERENCES [dbo].[Stan]([IDStan])
+GO
+
+ALTER TABLE [dbo].[Sastanak]
+ADD CONSTRAINT [FK_Sastanak_Zgrada] FOREIGN KEY([IDZgrada])
+REFERENCES [dbo].[Zgrada]([IDZgrada])
+GO
+
+ALTER TABLE [dbo].[TackaDnevnogReda]
+ADD CONSTRAINT [FK_Tacka_Sastanak] FOREIGN KEY([IDSastanak])
+REFERENCES [dbo].[Sastanak]([IDSastanak])
+GO
+
+ALTER TABLE [dbo].[Odluka]
+ADD CONSTRAINT [FK_Odluka_Tacka] FOREIGN KEY([IDTacka])
+REFERENCES [dbo].[TackaDnevnogReda]([IDTacka])
+GO
+
+ALTER TABLE [dbo].[GLAS]
+ADD CONSTRAINT [FK_Glas_Odluka] FOREIGN KEY([IDOdluka])
+REFERENCES [dbo].[Odluka]([IDOdluka])
+GO
+
+ALTER TABLE [dbo].[GLAS]
+ADD CONSTRAINT [FK_Glas_Korisnik] FOREIGN KEY([IDKorisnik])
+REFERENCES [dbo].[Korisnik]([IDKorisnik])
+GO
+
+ALTER TABLE [dbo].[Prisustvo]
+ADD CONSTRAINT [FK_Prisustvo_Sastanak] FOREIGN KEY([IDSastanak])
+REFERENCES [dbo].[Sastanak]([IDSastanak])
+GO
+
+ALTER TABLE [dbo].[Prisustvo]
+ADD CONSTRAINT [FK_Prisustvo_Korisnik] FOREIGN KEY([IDKorisnik])
+REFERENCES [dbo].[Korisnik]([IDKorisnik])
+GO

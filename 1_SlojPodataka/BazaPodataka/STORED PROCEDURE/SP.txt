@@ -1,0 +1,552 @@
+USE [KucniSavetDB]
+GO
+
+
+CREATE PROCEDURE [dbo].[DajSveZgrade]
+AS
+BEGIN
+    SELECT *
+    FROM [dbo].[Zgrada]
+END
+GO
+
+CREATE PROCEDURE [dbo].[DajZgraduPoId]
+    @IDZgrada INT
+AS
+BEGIN
+    SELECT *
+    FROM [dbo].[Zgrada]
+    WHERE IDZgrada = @IDZgrada
+END
+GO
+
+CREATE PROCEDURE [dbo].[DodajNovuZgradu]
+    @Naziv NVARCHAR(50),
+    @Adresa NVARCHAR(100)
+AS
+BEGIN
+    INSERT INTO [dbo].[Zgrada]
+    (
+        Naziv,
+        Adresa
+    )
+    VALUES
+    (
+        @Naziv,
+        @Adresa
+    )
+END
+GO
+
+CREATE PROCEDURE [dbo].[IzmeniZgradu]
+    @IDZgrada INT,
+    @Naziv NVARCHAR(50),
+    @Adresa NVARCHAR(100)
+AS
+BEGIN
+    UPDATE [dbo].[Zgrada]
+    SET
+        Naziv = @Naziv,
+        Adresa = @Adresa
+    WHERE IDZgrada = @IDZgrada
+END
+GO
+
+CREATE PROCEDURE [dbo].[ObrisiZgradu]
+    @IDZgrada INT
+AS
+BEGIN
+    DELETE FROM [dbo].[Zgrada]
+    WHERE IDZgrada = @IDZgrada
+END
+GO
+
+
+CREATE PROCEDURE [dbo].[DajSveStanove]
+AS
+BEGIN
+    SELECT *
+    FROM [dbo].[Stan]
+END
+GO
+
+CREATE PROCEDURE [dbo].[DajStanPoId]
+    @IDStan INT
+AS
+BEGIN
+    SELECT *
+    FROM [dbo].[Stan]
+    WHERE IDStan = @IDStan
+END
+GO
+
+CREATE PROCEDURE [dbo].[DodajNoviStan]
+    @BrojStana INT,
+    @Sprat INT,
+    @IDZgrada INT
+AS
+BEGIN
+    INSERT INTO [dbo].[Stan]
+    (
+        BrojStana,
+        Sprat,
+        IDZgrada
+    )
+    VALUES
+    (
+        @BrojStana,
+        @Sprat,
+        @IDZgrada
+    )
+END
+GO
+
+CREATE PROCEDURE [dbo].[IzmeniStan]
+    @IDStan INT,
+    @BrojStana INT,
+    @Sprat INT,
+    @IDZgrada INT
+AS
+BEGIN
+    UPDATE [dbo].[Stan]
+    SET
+        BrojStana = @BrojStana,
+        Sprat = @Sprat,
+        IDZgrada = @IDZgrada
+    WHERE IDStan = @IDStan
+END
+GO
+
+CREATE PROCEDURE [dbo].[ObrisiStan]
+    @IDStan INT
+AS
+BEGIN
+    DELETE FROM [dbo].[Stan]
+    WHERE IDStan = @IDStan
+END
+GO
+
+
+CREATE PROCEDURE [dbo].[DajSveKorisnike]
+AS
+BEGIN
+    SELECT *
+    FROM [dbo].[Korisnik]
+END
+GO
+
+CREATE PROCEDURE [dbo].[DajKorisnikaPoId]
+    @IDKorisnik INT
+AS
+BEGIN
+    SELECT *
+    FROM [dbo].[Korisnik]
+    WHERE IDKorisnik = @IDKorisnik
+END
+GO
+
+CREATE PROCEDURE [dbo].[DajKorisnikaPoKorisnickomImenuISifri]
+    @KorisnickoIme NVARCHAR(30),
+    @Sifra NVARCHAR(30)
+AS
+BEGIN
+    SELECT *
+    FROM [dbo].[Korisnik]
+    WHERE KorisnickoIme = @KorisnickoIme
+      AND Sifra = @Sifra
+END
+GO
+
+CREATE PROCEDURE [dbo].[DodajNovogKorisnika]
+    @Ime NVARCHAR(30),
+    @Prezime NVARCHAR(40),
+    @KorisnickoIme NVARCHAR(30),
+    @Sifra NVARCHAR(30),
+    @Telefon NVARCHAR(20),
+    @Email NVARCHAR(50),
+    @Uloga NVARCHAR(20),
+    @IDStan INT
+AS
+BEGIN
+    INSERT INTO [dbo].[Korisnik]
+    (
+        Ime,
+        Prezime,
+        KorisnickoIme,
+        Sifra,
+        Telefon,
+        Email,
+        Uloga,
+        IDStan
+    )
+    VALUES
+    (
+        @Ime,
+        @Prezime,
+        @KorisnickoIme,
+        @Sifra,
+        @Telefon,
+        @Email,
+        @Uloga,
+        @IDStan
+    )
+END
+GO
+
+CREATE PROCEDURE [dbo].[IzmeniKorisnika]
+    @IDKorisnik INT,
+    @Ime NVARCHAR(30),
+    @Prezime NVARCHAR(40),
+    @KorisnickoIme NVARCHAR(30),
+    @Sifra NVARCHAR(30),
+    @Telefon NVARCHAR(20),
+    @Email NVARCHAR(50),
+    @Uloga NVARCHAR(20),
+    @IDStan INT
+AS
+BEGIN
+    UPDATE [dbo].[Korisnik]
+    SET
+        Ime = @Ime,
+        Prezime = @Prezime,
+        KorisnickoIme = @KorisnickoIme,
+        Sifra = @Sifra,
+        Telefon = @Telefon,
+        Email = @Email,
+        Uloga = @Uloga,
+        IDStan = @IDStan
+    WHERE IDKorisnik = @IDKorisnik
+END
+GO
+
+CREATE PROCEDURE [dbo].[ObrisiKorisnika]
+    @IDKorisnik INT
+AS
+BEGIN
+    DELETE FROM [dbo].[Korisnik]
+    WHERE IDKorisnik = @IDKorisnik
+END
+GO
+
+
+CREATE PROCEDURE [dbo].[DajSveSastanke]
+AS
+BEGIN
+    SELECT *
+    FROM [dbo].[Sastanak]
+END
+GO
+
+CREATE PROCEDURE [dbo].[DajSastanakPoId]
+    @IDSastanak INT
+AS
+BEGIN
+    SELECT *
+    FROM [dbo].[Sastanak]
+    WHERE IDSastanak = @IDSastanak
+END
+GO
+
+CREATE PROCEDURE [dbo].[DodajNoviSastanak]
+    @DatumVreme DATETIME,
+    @Mesto NVARCHAR(100),
+    @Tema NVARCHAR(100),
+    @Opis NVARCHAR(200),
+    @IDZgrada INT
+AS
+BEGIN
+    INSERT INTO [dbo].[Sastanak]
+    (
+        DatumVreme,
+        Mesto,
+        Tema,
+        Opis,
+        IDZgrada
+    )
+    VALUES
+    (
+        @DatumVreme,
+        @Mesto,
+        @Tema,
+        @Opis,
+        @IDZgrada
+    )
+END
+GO
+
+CREATE PROCEDURE [dbo].[IzmeniSastanak]
+    @IDSastanak INT,
+    @DatumVreme DATETIME,
+    @Mesto NVARCHAR(100),
+    @Tema NVARCHAR(100),
+    @Opis NVARCHAR(200),
+    @IDZgrada INT
+AS
+BEGIN
+    UPDATE [dbo].[Sastanak]
+    SET
+        DatumVreme = @DatumVreme,
+        Mesto = @Mesto,
+        Tema = @Tema,
+        Opis = @Opis,
+        IDZgrada = @IDZgrada
+    WHERE IDSastanak = @IDSastanak
+END
+GO
+
+CREATE PROCEDURE [dbo].[ObrisiSastanak]
+    @IDSastanak INT
+AS
+BEGIN
+    DELETE FROM [dbo].[Sastanak]
+    WHERE IDSastanak = @IDSastanak
+END
+GO
+
+
+CREATE PROCEDURE [dbo].[DajSveTackeDnevnogReda]
+AS
+BEGIN
+    SELECT *
+    FROM [dbo].[TackaDnevnogReda]
+END
+GO
+
+CREATE PROCEDURE [dbo].[DajTackuDnevnogRedaPoId]
+    @IDTacka INT
+AS
+BEGIN
+    SELECT *
+    FROM [dbo].[TackaDnevnogReda]
+    WHERE IDTacka = @IDTacka
+END
+GO
+
+CREATE PROCEDURE [dbo].[DajTackeDnevnogRedaZaSastanak]
+    @IDSastanak INT
+AS
+BEGIN
+    SELECT *
+    FROM [dbo].[TackaDnevnogReda]
+    WHERE IDSastanak = @IDSastanak
+    ORDER BY RedniBroj
+END
+GO
+
+CREATE PROCEDURE [dbo].[DodajNovuTackuDnevnogReda]
+    @Naziv NVARCHAR(100),
+    @Opis NVARCHAR(200),
+    @RedniBroj INT,
+    @IDSastanak INT
+AS
+BEGIN
+    INSERT INTO [dbo].[TackaDnevnogReda]
+    (
+        Naziv,
+        Opis,
+        RedniBroj,
+        IDSastanak
+    )
+    VALUES
+    (
+        @Naziv,
+        @Opis,
+        @RedniBroj,
+        @IDSastanak
+    )
+END
+GO
+
+CREATE PROCEDURE [dbo].[IzmeniTackuDnevnogReda]
+    @IDTacka INT,
+    @Naziv NVARCHAR(100),
+    @Opis NVARCHAR(200),
+    @RedniBroj INT,
+    @IDSastanak INT
+AS
+BEGIN
+    UPDATE [dbo].[TackaDnevnogReda]
+    SET
+        Naziv = @Naziv,
+        Opis = @Opis,
+        RedniBroj = @RedniBroj,
+        IDSastanak = @IDSastanak
+    WHERE IDTacka = @IDTacka
+END
+GO
+
+CREATE PROCEDURE [dbo].[ObrisiTackuDnevnogReda]
+    @IDTacka INT
+AS
+BEGIN
+    DELETE FROM [dbo].[TackaDnevnogReda]
+    WHERE IDTacka = @IDTacka
+END
+GO
+
+
+CREATE PROCEDURE [dbo].[DajSveOdluke]
+AS
+BEGIN
+    SELECT *
+    FROM [dbo].[Odluka]
+END
+GO
+
+CREATE PROCEDURE [dbo].[DajOdlukuPoId]
+    @IDOdluka INT
+AS
+BEGIN
+    SELECT *
+    FROM [dbo].[Odluka]
+    WHERE IDOdluka = @IDOdluka
+END
+GO
+
+CREATE PROCEDURE [dbo].[DajOdlukeZaTacku]
+    @IDTacka INT
+AS
+BEGIN
+    SELECT *
+    FROM [dbo].[Odluka]
+    WHERE IDTacka = @IDTacka
+    ORDER BY DatumDonosenja
+END
+GO
+
+CREATE PROCEDURE [dbo].[DajSveOdlukeZaGlasanje]
+AS
+BEGIN
+    SELECT IDOdluka, TekstOdluke, DatumDonosenja
+    FROM [dbo].[Odluka]
+    ORDER BY DatumDonosenja DESC
+END
+GO
+
+CREATE PROCEDURE [dbo].[DodajNovuOdluku]
+    @TekstOdluke NVARCHAR(300),
+    @DatumDonosenja DATETIME,
+    @IDTacka INT
+AS
+BEGIN
+    INSERT INTO [dbo].[Odluka]
+    (
+        TekstOdluke,
+        DatumDonosenja,
+        IDTacka
+    )
+    VALUES
+    (
+        @TekstOdluke,
+        @DatumDonosenja,
+        @IDTacka
+    )
+END
+GO
+
+CREATE PROCEDURE [dbo].[IzmeniOdluku]
+    @IDOdluka INT,
+    @TekstOdluke NVARCHAR(300),
+    @DatumDonosenja DATETIME,
+    @IDTacka INT
+AS
+BEGIN
+    UPDATE [dbo].[Odluka]
+    SET
+        TekstOdluke = @TekstOdluke,
+        DatumDonosenja = @DatumDonosenja,
+        IDTacka = @IDTacka
+    WHERE IDOdluka = @IDOdluka
+END
+GO
+
+CREATE PROCEDURE [dbo].[ObrisiOdluku]
+    @IDOdluka INT
+AS
+BEGIN
+    DELETE FROM [dbo].[Odluka]
+    WHERE IDOdluka = @IDOdluka
+END
+GO
+
+
+CREATE PROCEDURE [dbo].[DajSveGlasove]
+AS
+BEGIN
+    SELECT *
+    FROM [dbo].[Glas]
+END
+GO
+
+CREATE PROCEDURE [dbo].[DajGlasoveZaOdluku]
+    @IDOdluka INT
+AS
+BEGIN
+    SELECT *
+    FROM [dbo].[Glas]
+    WHERE IDOdluka = @IDOdluka
+END
+GO
+
+CREATE PROCEDURE [dbo].[DodajNoviGlas]
+    @TipGlasa NVARCHAR(20),
+    @DatumGlasanja DATETIME,
+    @IDOdluka INT,
+    @IDKorisnik INT
+AS
+BEGIN
+    INSERT INTO [dbo].[Glas]
+    (
+        TipGlasa,
+        DatumGlasanja,
+        IDOdluka,
+        IDKorisnik
+    )
+    VALUES
+    (
+        @TipGlasa,
+        @DatumGlasanja,
+        @IDOdluka,
+        @IDKorisnik
+    )
+END
+GO
+
+CREATE PROCEDURE [dbo].[IzmeniGlas]
+    @IDGlas INT,
+    @TipGlasa NVARCHAR(20),
+    @DatumGlasanja DATETIME,
+    @IDOdluka INT,
+    @IDKorisnik INT
+AS
+BEGIN
+    UPDATE [dbo].[Glas]
+    SET
+        TipGlasa = @TipGlasa,
+        DatumGlasanja = @DatumGlasanja,
+        IDOdluka = @IDOdluka,
+        IDKorisnik = @IDKorisnik
+    WHERE IDGlas = @IDGlas
+END
+GO
+
+CREATE PROCEDURE [dbo].[ObrisiGlas]
+    @IDGlas INT
+AS
+BEGIN
+    DELETE FROM [dbo].[Glas]
+    WHERE IDGlas = @IDGlas
+END
+GO
+
+
+CREATE PROCEDURE [dbo].[DajIzvestajSastanka]
+    @IDSastanak INT
+AS
+BEGIN
+    SELECT *
+    FROM [dbo].[vw_IzvestajSastanka]
+    WHERE IDSastanak = @IDSastanak
+    ORDER BY RedniBroj
+END
+GO
